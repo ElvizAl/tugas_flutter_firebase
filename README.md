@@ -1,17 +1,38 @@
-# belajar1
+# Tugas Flutter — Firebase Authentication dan Notifikasi
 
-A new Flutter project.
+| Identitas | Keterangan |
+| --- | --- |
+| Nama | Elvis Al Amsory |
+| NIM | 1124160108 |
+| Kelas | TI SE M |
 
-## Getting Started
+Aplikasi Android `belajar1` menggunakan Flutter dan Firebase. Pengguna masuk dengan email dan kata sandi melalui Firebase Authentication. Aplikasi menerima notifikasi dari Firebase Cloud Messaging (FCM) dan membuka halaman **Detail Notifikasi** saat notifikasi diketuk.
 
-This project is a starting point for a Flutter application.
+## Cara menjalankan
 
-A few resources to get you started if this is your first Flutter project:
+Jalankan perintah berikut dari folder proyek dengan emulator Android aktif atau perangkat Android terhubung.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```powershell
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Masuk dengan akun yang terdaftar di Firebase Authentication. Izinkan notifikasi jika Android meminta izin.
+
+## Screenshot hasil
+
+### Halaman login
+
+![Halaman login](login.png)
+
+### Halaman utama
+
+![Halaman utama](home.png)
+
+### Notifikasi masuk
+
+![Notifikasi masuk](notifikasi.png)
+
+### Detail notifikasi
+
+![Halaman detail notifikasi](detail%20nofikasi.png)
