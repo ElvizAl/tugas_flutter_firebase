@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "728693222710",
+    "project_id": "ubbbbu",
+    "storage_bucket": "ubbbbu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728693222710:android:c34464916b11da838e5797",
+        "android_client_info": {
+          "package_name": "com.belajar.fluterrr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfP2HVbglvGA7xJW_4qAJ0uBNofV_UjHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728693222710:android:c58ece05ecd506078e5797",
+        "android_client_info": {
+          "package_name": "com.example.belajar1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfP2HVbglvGA7xJW_4qAJ0uBNofV_UjHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
