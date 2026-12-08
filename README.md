@@ -6,7 +6,7 @@
 | NIM | 1124160108 |
 | Kelas | TI SE M |
 
-Aplikasi Android `belajar1` menggunakan Flutter dan Firebase. Pengguna masuk dengan email dan kata sandi melalui Firebase Authentication. Aplikasi menerima notifikasi dari Firebase Cloud Messaging (FCM) dan membuka halaman **Detail Notifikasi** saat notifikasi diketuk.
+Aplikasi Android `belajar1` menggunakan Flutter dan Firebase. Pengguna masuk dengan email dan kata sandi melalui Firebase Authentication. Aplikasi menerima notifikasi dari Firebase Cloud Messaging (FCM), baik secara langsung maupun yang dikirim dari backend (`POST /api/notifications`), dan membuka halaman **Detail Notifikasi** saat notifikasi diketuk.
 
 ## Cara menjalankan
 
@@ -36,3 +36,11 @@ Masuk dengan akun yang terdaftar di Firebase Authentication. Izinkan notifikasi 
 ### Detail notifikasi
 
 ![Halaman detail notifikasi](detail%20nofikasi.png)
+
+### Pengiriman notifikasi dari backend
+
+![Pengiriman notifikasi dari backend](backend.png)
+
+### Notifikasi masuk dari backend
+
+![Notifikasi masuk dari backend](notif%20dari%20backend.png)
